@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vought International | Official Corporate Portal</title>
+    <!-- Tailwind CSS para diseño moderno -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome para iconos de la serie -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #060911;
+            color: #f3f4f6;
+        }
+        .vought-glow:hover {
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+        }
+        .vnn-ticker {
+            animation: ticker 25s linear infinite;
+        }
+        @keyframes ticker {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- VNN BREAKING NEWS TICKER -->
+    <div class="bg-red-700 text-white text-xs font-bold py-2 overflow-hidden whitespace-nowrap border-b border-red-900 z-50 relative">
+        <div class="inline-block vnn-ticker uppercase tracking-wider">
+            <span class="bg-black px-2 py-0.5 rounded text-[10px] mr-2">BREAKING NEWS</span> 
+            VNN: CEO Ashley Barrett confirms Supe productivity is up 14% • Vought Stock reaches all-time high • Disclaimer: Starlight is officially classified as a traitor, report any sightings immediately • Homelander states: "You are the real heroes" • Godolkin University applications now open! • 
+        </div>
+    </div>
+
+    <!-- NAV BAR -->
+    <nav class="border-b border-gray-900 bg-[#0c1220]/90 backdrop-blur sticky top-0 z-40 px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <span class="text-2xl font-black tracking-tighter text-white">VOUGHT</span>
+            <span class="text-xs text-red-500 font-bold tracking-widest bg-red-950/40 px-1.5 py-0.5 rounded border border-red-900">INTERNATIONAL</span>
+        </div>
+        <div class="hidden lg:flex space-x-8 text-xs font-bold uppercase tracking-wider text-gray-400">
+            <a href="#heroes" class="hover:text-blue-400 transition">The Seven Portfolio</a>
+            <a href="#movies" class="hover:text-blue-400 transition">Vought+ Studios</a>
+            <a href="#pharma" class="hover:text-blue-400 transition">Vought Pharma</a>
+            <a href="#finance" class="hover:text-blue-400 transition">Global Markets</a>
+        </div>
+        <div>
+            <button onclick="toggleModal()" class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 rounded font-black text-xs uppercase tracking-widest transition shadow-lg shadow-red-900/40">
+                <i class="fa-solid fa-triangle-exclamation mr-2 animate-pulse"></i>Report Crime
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO BANNER BACKGROUND SECTION -->
+    <header class="relative py-36 px-6 text-center border-b border-gray-900 overflow-hidden bg-[#0a0f1d]">
+        
+        <!-- IMAGEN DE FONDO DEL BANNER PRINCIPAL (REVISADA) -->
+        <img src="https://uploads-ssl.webflow.com/5fabcad94b858da9769eb4fa/5ff8c6b58ea7ec818222223a_opengraph.png" class="absolute inset-0 w-full h-full object-cover z-0 opacity-40">
+        
+        <!-- Capas de diseño corporativo sobre el banner -->
+        <div class="absolute inset-0 bg-gradient-to-r from-blue-900/40 via-transparent to-red-900/30 z-0"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#060911]/60 to-[#060911] z-0"></div>
+        <div class="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#3b82f6_1px,transparent_1px),linear-gradient(to_bottom,#3b82f6_1px,transparent_1px)] bg-[size:30px_30px] z-0"></div>
+        
+        <!-- CONTENIDO DEL HERO BANNER -->
+        <div class="max-w-4xl mx-auto relative z-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-blue-400 bg-blue-950/80 px-4 py-1.5 rounded-full border border-blue-800/60 backdrop-blur-sm">
+                <i class="fa-solid fa-shield mr-1"></i> Global Security & Sovereignty
+            </span>
+            <h1 class="text-4xl md:text-7xl font-black text-white mt-8 tracking-tight leading-none uppercase drop-shadow-lg">
+                Saving America <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-indigo-300 to-red-400">One City at a Time</span>
+            </h1>
+            <p class="text-gray-300 mt-6 text-base md:text-lg max-w-2xl mx-auto font-normal drop-shadow">
+                For over seven decades, Vought has managed global defense, elite cellular innovation, and premier entertainment to guarantee absolute peace of mind.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+                <button class="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-bold text-sm px-8 py-4 rounded transition shadow-lg shadow-indigo-950/50 uppercase tracking-wider">
+                    Invest in Vought
+                </button>
+                <a href="#pharma" class="bg-black/40 backdrop-blur-sm border border-gray-800 hover:border-gray-600 text-gray-300 font-bold text-sm px-8 py-4 rounded transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-flask-vial text-blue-400"></i> Explore Vought Pharma
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOVIES SECTION (VOUGHT+ STUDIOS) -->
+    <section id="movies" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center md:text-left md:flex justify-between items-end mb-10">
+            <div>
+                <span class="text-xs font-bold text-red-500 uppercase tracking-widest"><i class="fa-solid fa-clapperboard mr-1"></i> Vought+ Originals</span>
+                <h2 class="text-4xl font-black text-white mt-2 uppercase tracking-tight">Cinematic Universe</h2>
+            </div>
+            <p class="text-gray-500 text-xs font-medium max-w-xs mt-4 md:mt-0">All streaming profits directly fund collateral damage reconstruction bills across America.</p>
+        </div>
+
+        <!-- FILTROS DE CATEGORÍAS -->
+        <div class="flex flex-wrap gap-2 mb-8 border-b border-gray-900 pb-6 text-xs font-bold uppercase tracking-wider">
+            <button class="bg-blue-600 text-white px-4 py-2 rounded">All Releases</button>
+            <button class="bg-[#121824] text-gray-400 hover:text-white px-4 py-2 rounded transition">The Seven</button>
+            <button class="bg-[#121824] text-gray-400 hover:text-white px-4 py-2 rounded transition">Documentaries</button>
+            <button class="bg-[#121824] text-gray-400 hover:text-white px-4 py-2 rounded transition">Action & Sci-Fi</button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <!-- Película 1: Homelander / Dawn of the Seven -->
+            <div class="bg-[#0f1524] rounded-xl overflow-hidden border border-gray-800 hover:border-blue-900 transition group vought-glow">
+                <div class="h-64 bg-gradient-to-b from-blue-900 via-red-950 to-slate-900 flex flex-col justify-between p-4 relative overflow-hidden">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFJQ4AnxsMqaMVhzatFo-S4MJ4YnyZjQ0FKg&s" class="absolute inset-0 w-full h-full object-cover z-0 group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:12px_12px]"></div>
+                    <span class="self-end bg-red-600 text-[9px] uppercase font-black px-2 py-0.5 rounded tracking-widest text-white z-10">THE SEVEN</span>
+                    <div class="text-center z-10">
+                        <i class="fa-solid fa-crown text-5xl text-yellow-400 drop-shadow-md opacity-80 group-hover:scale-110 transition duration-300"></i>
+                    </div>
+                    <span class="text-center font-black text-xs uppercase tracking-widest text-yellow-500 bg-black/60 py-1 rounded backdrop-blur-sm border border-yellow-600/30 z-10">HOMELANDER</span>
+                </div>
+                <div class="p-5">
+                    <h4 class="font-extrabold text-white text-base uppercase tracking-tight">Dawn of the Seven: Director's Cut</h4>
+                    <p class="text-xs text-gray-400 mt-2 line-clamp-2">Bourke’s masterwork. Witness the epic victory against the supreme enemies of liberty.</p>
+                    <div class="flex gap-2 mt-4 text-xs font-bold">
+                        <button class="flex-1 bg-gray-800 hover:bg-gray-700 text-white py-2 rounded">Stream</button>
+                        <button class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-2 rounded">Buy $19.99</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Película 2: Queen Maeve -->
+            <div class="bg-[#0f1524] rounded-xl overflow-hidden border border-gray-800 hover:border-amber-900 transition group vought-glow">
+                <div class="h-64 bg-gradient-to-b from-amber-800 via-stone-900 to-slate-900 flex flex-col justify-between p-4 relative overflow-hidden">
+                    <img src="https://static.wikia.nocookie.net/amazons-the-boys/images/e/ee/Queen_Maeve_Her_Majesty.jpg/revision/latest?cb=20230102190129" class="absolute inset-0 w-full h-full object-cover z-0 group-hover:scale-105 transition duration-500">
+                    <span class="self-end bg-amber-600 text-[9px] uppercase font-black px-2 py-0.5 rounded tracking-widest text-white z-10">INSPIRATIONAL</span>
+                    <div class="text-center z-10">
+                        <i class="fa-solid fa-shield-halved text-5xl text-amber-200 opacity-80 group-hover:scale-110 transition duration-300"></i>
+                    </div>
+                    <span class="text-center font-black text-xs uppercase tracking-widest text-amber-400 bg-black/60 py-1 rounded backdrop-blur-sm z-10">QUEEN MAEVE</span>
+                </div>
+                <div class="p-5">
+                    <h4 class="font-extrabold text-white text-base uppercase tracking-tight">Maeve: Brave and Bold</h4>
+                    <p class="text-xs text-gray-400 mt-2 line-clamp-2">An intimate, powerful corporate biopic tracing the legacy of our favorite warrior queen.</p>
+                    <div class="flex gap-2 mt-4 text-xs font-bold">
+                        <button class="flex-1 bg-gray-800 hover:bg-gray-700 text-white py-2 rounded">Stream</button>
+                        <button class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-2 rounded">Buy $14.99</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Película 3: Black Noir -->
+            <div class="bg-[#0f1524] rounded-xl overflow-hidden border border-gray-800 hover:border-gray-600 transition group vought-glow">
+                <div class="h-64 bg-gradient-to-b from-neutral-900 via-black to-zinc-900 flex flex-col justify-between p-4 relative overflow-hidden">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp-uWXPjKg3_2lodrLl0Kfzq8LuRvQNaSl-g&s" class="absolute inset-0 w-full h-full object-cover z-0 group-hover:scale-105 transition duration-500">
+                    <span class="self-end bg-neutral-700 text-[9px] uppercase font-black px-2 py-0.5 rounded tracking-widest text-white z-10">ACTION</span>
+                    <div class="text-center z-10">
+                        <i class="fa-solid fa-user-ninja text-5xl text-zinc-500 opacity-60 group-hover:rotate-12 transition duration-300"></i>
+                    </div>
+                    <span class="text-center font-black text-xs uppercase tracking-widest text-zinc-400 bg-black/60 py-1 rounded backdrop-blur-sm z-10">BLACK NOIR</span>
+                </div>
+                <div class="p-5">
+                    <h4 class="font-extrabold text-white text-base uppercase tracking-tight">Noir: Silent Insurrection</h4>
+                    <p class="text-xs text-gray-400 mt-2 line-clamp-2">No dialogue. Pure patriotic justice. The highest rated stealth thriller of the fiscal year.</p>
+                    <div class="flex gap-2 mt-4 text-xs font-bold">
+                        <button class="flex-1 bg-gray-800 hover:bg-gray-700 text-white py-2 rounded">Stream</button>
+                        <button class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-2 rounded">Buy $19.99</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Película 4: The Deep -->
+            <div class="bg-[#0f1524] rounded-xl overflow-hidden border border-gray-800 hover:border-teal-900 transition group vought-glow">
+                <div class="h-64 bg-gradient-to-b from-teal-900 via-cyan-950 to-slate-900 flex flex-col justify-between p-4 relative overflow-hidden">
+                    <img src="https://static0.srcdn.com/wordpress/wp-content/uploads/2022/07/Namor-Aquaman-King-Shark-Deep-Art.jpg" class="absolute inset-0 w-full h-full object-cover z-0 group-hover:scale-105 transition duration-500">
+                    <span class="self-end bg-cyan-600 text-[9px] uppercase font-black px-2 py-0.5 rounded tracking-widest text-white z-10">ECO-FRIENDLY</span>
+                    <div class="text-center z-10">
+                        <i class="fa-solid fa-fish text-5xl text-cyan-300 opacity-70 group-hover:-translate-y-2 transition duration-300"></i>
+                    </div>
+                    <span class="text-center font-black text-xs uppercase tracking-widest text-cyan-400 bg-black/60 py-1 rounded backdrop-blur-sm z-10">THE DEEP</span>
+                </div>
+                <div class="p-5">
+                    <h4 class="font-extrabold text-white text-base uppercase tracking-tight">The Deep: Ocean Whispers</h4>
+                    <p class="text-xs text-gray-400 mt-2 line-clamp-2">An ecological documentary about saving the oceans, starring Vought's Master of the Seas.</p>
+                    <div class="flex gap-2 mt-4 text-xs font-bold">
+                        <button class="flex-1 bg-gray-800 hover:bg-gray-700 text-white py-2 rounded">Stream</button>
+                        <button class="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-2 rounded">Buy $9.99</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- VOUGHT PHARMACEUTICALS (COMPOUND V) -->
+    <section id="pharma" class="bg-[#0b101d] py-24 border-t border-b border-gray-900 px-6 relative">
+        <div class="absolute inset-0 opacity-5 bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+        
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
+            <div>
+                <span class="text-xs font-bold text-blue-500 uppercase tracking-widest"><i class="fa-solid fa-microscope mr-1"></i> Medical Advancements</span>
+                <h2 class="text-4xl font-black text-white mt-2 uppercase tracking-tight">Designing Tomorrow's DNA</h2>
+                <p class="text-gray-400 mt-4 text-sm leading-relaxed">
+                    At Vought Pharma, we don't wait for evolution. Our breakthrough medical compound unlocks the extraordinary hidden inside the human cell matrix. Engineering elite defense forces for municipal safety.
+                </p>
+                
+                <div class="mt-8 space-y-4">
+                    <div class="p-4 bg-[#111827] rounded-lg border border-gray-800 flex gap-4">
+                        <div class="text-blue-400 text-xl"><i class="fa-solid fa-vial-circle-check"></i></div>
+                        <div>
+                            <h5 class="text-sm font-bold text-white uppercase">Compound V (Classic)</h5>
+                            <p class="text-xs text-gray-500 mt-1">Our flagship miracle formula. Responsibly creating global peacekeepers since 1945.</p>
+                        </div>
+                    </div>
+                    <div class="p-4 bg-[#111827] rounded-lg border border-red-950/40 flex gap-4">
+                        <div class="text-red-400 text-xl"><i class="fa-solid fa-bolt"></i></div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <h5 class="text-sm font-bold text-white uppercase">V24 (Temporary Formula)</h5>
+                                <span class="bg-red-900/50 text-red-400 text-[9px] px-1.5 font-bold uppercase rounded border border-red-800">Experimental</span>
+                            </div>
+                            <p class="text-xs text-gray-500 mt-1">24 hours of pure superhero capability. Side effects may include mild green leakage, insomnia, and localized tissue failure.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-[#12192c] border border-blue-900/30 rounded-2xl p-8 flex flex-col items-center justify-center text-center shadow-xl relative">
+                <div class="absolute -top-3 -right-3 bg-blue-600 text-white text-[10px] font-black uppercase px-2 py-1 rounded shadow">
+                    Top Secret / Restricted
+                </div>
+                <div class="w-24 h-24 rounded-full bg-blue-950 flex items-center justify-center text-blue-400 mb-6 border border-blue-500/30 shadow-inner animate-pulse">
+                    <i class="fa-solid fa-flask text-4xl"></i>
+                </div>
+                <h4 class="text-xl font-black text-white uppercase tracking-wider">VOUGHT CELLULAR ACCELERATOR</h4>
+                <p class="text-xs text-gray-500 mt-2 max-w-sm">Strictly prohibited for non-authorized personnel. Distribution is managed strictly by the Vought Executive Board under Edgar's supervision.</p>
+                <button class="mt-6 w-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs uppercase tracking-widest py-3 rounded transition">
+                    Request Clinical Trials Authorization
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORPORATE MARKETING STATS -->
+    <section id="finance" class="py-24 px-6 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div>
+            <span class="text-xs font-bold text-emerald-500 uppercase tracking-widest">Vought Credit Union</span>
+            <h2 class="text-4xl font-black text-white mt-2 uppercase tracking-tight">Secure Financial Freedom</h2>
+            <p class="text-gray-400 mt-4 text-sm leading-relaxed">
+                Join Vought Elite Banking. Open an account today to secure high-yield asset returns backed directly by government defense contracts and global superhero merchandise sales.
+            </p>
+            <div class="mt-6 space-y-3 text-xs font-medium text-gray-300">
+                <div class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-500"></i> Free 3 shares of $VGHT stock on sign-up.</div>
+                <div class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-500"></i> Total insurance protection against collateral battle destruction.</div>
+                <div class="flex items-center gap-3"><i class="fa-solid fa-check text-emerald-500"></i> Exclusive Homelander Gold Card edition.</div>
+            </div>
+        </div>
+
+        <!-- Stock Widget -->
+        <div class="bg-[#0f1524] rounded-xl border border-gray-800 p-6 shadow-2xl">
+            <div class="flex justify-between items-center mb-6">
+                <div>
+                    <span class="text-xs text-gray-500 font-bold uppercase tracking-wider">Vought Stock Index</span>
+                    <h3 class="text-2xl font-black text-white mt-1">VGHT (NYSE)</h3>
+                </div>
+                <div class="text-right">
+                    <span class="text-2xl font-black text-emerald-400">$3,421.15</span>
+                    <p class="text-xs text-emerald-400 font-bold mt-0.5"><i class="fa-solid fa-circle-arrow-up mr-1"></i> +$312.40 (10.05%)</p>
+                </div>
+            </div>
+            <div class="h-28 flex items-end gap-2 pt-4 border-b border-gray-800 pb-2">
+                <div class="bg-gray-800 w-full h-1/4 rounded-t"></div>
+                <div class="bg-gray-800 w-full h-1/3 rounded-t"></div>
+                <div class="bg-gray-800 w-full h-1/2 rounded-t"></div>
+                <div class="bg-emerald-500/30 w-full h-2/3 rounded-t border-t border-emerald-400"></div>
+                <div class="bg-emerald-500/50 w-full h-4/5 rounded-t border-t-2 border-emerald-400"></div>
+                <div class="bg-emerald-500 w-full h-full rounded-t border-t-2 border-emerald-400"></div>
+            </div>
+            <div class="flex justify-between text-[10px] text-gray-500 font-bold uppercase mt-3">
+                <span>1W</span><span>1M</span><span>3M</span><span class="text-blue-400 font-black">YTD</span><span>5Y</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-gray-900 bg-[#060a10] py-16 px-6 text-center text-xs text-gray-500">
+        <p class="max-w-3xl mx-auto leading-relaxed uppercase tracking-wider text-[10px] text-gray-600">
+            Corporate Warning: Unauthorized investigation into Vought International, Compound V, or executive scheduling is a federal offense under the Patriot Act. Vigilante behavior will be addressed immediately by Black Noir.
+        </p>
+        <p class="mt-8 text-gray-700">© 2026 Vought International. For entertainment purposes only (Tribute to The Boys).</p>
+    </footer>
+
+    <!-- INTERACTIVE CRIME REPORT MODAL -->
+    <div id="emergencyModal" class="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 flex items-center justify-center hidden p-4">
+        <div class="bg-[#0f1524] border border-red-900 max-w-lg w-full rounded-xl overflow-hidden shadow-2xl">
+            <div class="bg-red-950/60 border-b border-red-900 p-4 flex justify-between items-center">
+                <h3 class="text-xs font-black text-red-400 uppercase tracking-widest"><i class="fa-solid fa-triangle-exclamation mr-2"></i>Report Crime Activity</h3>
+                <button onclick="toggleModal()" class="text-gray-400 hover:text-white text-lg">&times;</button>
+            </div>
+            <div class="p-6">
+                <p class="text-xs text-gray-400 mb-4 leading-relaxed">
+                    Notice: Reports regarding rogue supes or Starlight movement are prioritized. False claims will result in immediate termination of your Vought+ subscription.
+                </p>
+                <form onsubmit="submitEmergency(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-[10px] font-bold text-gray-400 uppercase mb-1">Citizen Full Name</label>
+                        <input type="text" required class="w-full bg-[#080c14] border border-gray-800 rounded px-3 py-2 text-sm text-white focus:outline-none focus:border-red-600">
+                    </div>
+                    <div>
+                        <label class="block text-[10px] font-bold text-gray-400 uppercase mb-1">Location of Crime (City/State)</label>
+                        <input type="text" required class="w-full bg-[#080c14] border border-gray-800 rounded px-3 py-2 text-sm text-white focus:outline-none focus:border-red-600">
+                    </div>
+                    <div>
+                        <label class="block text-[10px] font-bold text-gray-400 uppercase mb-1">Incident Details</label>
+                        <textarea rows="3" required placeholder="Describe what you witnessed..." class="w-full bg-[#080c14] border border-gray-800 rounded px-3 py-2 text-sm text-white focus:outline-none focus:border-red-600"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-red-600 hover:bg-red-700 text-white font-black py-3 rounded text-xs uppercase tracking-widest transition">
+                        Dispatch Supe Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script>
+        function toggleModal() {
+            const modal = document.getElementById('emergencyModal');
+            modal.classList.toggle('hidden');
+        }
+
+        function submitEmergency(e) {
+            e.preventDefault();
+            alert("Report received by Vought Crime Control. If Homelander is in a good mood, he might fly over. Thank you for your obedience!");
+            toggleModal();
+        }
+    </script>
+</body>
+</html>
